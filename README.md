@@ -18,8 +18,9 @@ python -m pip install --no-deps basic-pitch==0.4.0
 
 ## 2. Dataset, documentazione studiata con l'AI
 
-1. Per la validazione, scaricare [BabySlakh 16 kHz](https://zenodo.org/records/4603870) (`babyslakh_16k.tar.gz`) ed estrarre il contenuto in `Datasets/babyslakh_16k/`, in modo che le cartelle `TrackXXXXX` siano al suo interno. 
-   Per riprodurre gli esempi di sviluppo e mantenere il criterio di esclusione delle tracce già utilizzate.
+1. Per la validazione, scaricare [BabySlakh 16 kHz](https://zenodo.org/records/4603870) (`babyslakh_16k.tar.gz`) ed estrarre il contenuto in `Datasets/babyslakh_16k/`, 
+    in modo che le cartelle `TrackXXXXX` siano al suo interno. 
+    Per riprodurre gli esempi di sviluppo e mantenere il criterio di esclusione delle tracce già utilizzate.
 2. Conservare i due file `selection.csv` della consegna nelle cartelle `Datasets/data/Slakh2100_redux/validation/` e `Datasets/data/Slakh2100_redux/test/`: contengono le tracce selezionate e la revisione del repository.
 3. Avviare il download selettivo dei 30 brani di validation e dei 20 di test:
    python hugging_face_tracks_collection.py
@@ -29,7 +30,7 @@ Struttura attesa:
 
 Progetto/
 ├── Datasets/
-│   ├── babyslakh_16k/TrackXXXXX/...
+│   ├── babyslakh_16k/TrackXXXXX/... (se scaricata a mano)
 │   └── data/Slakh2100_redux/
 │       ├── validation/
 │       │   ├── selection.csv
